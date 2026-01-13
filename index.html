@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profit Sharing Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Profit Sharing Calculator</h1>
+            <p>Calculate shares for Abhishek & Animesh</p>
+        </header>
+
+        <div class="input-group">
+            <label for="profit">Total Profit (₹)</label>
+            <input type="number" id="profit" placeholder="Enter total profit amount" min="0">
+        </div>
+
+        <button id="calculate-btn">Calculate Shares</button>
+
+        <div id="results" class="results-container hidden">
+            <div class="card abhishek">
+                <h2>Abhishek (Me)</h2>
+                <div class="row">
+                    <span>Gross Share</span>
+                    <span class="amount" id="abhi-gross">₹0</span>
+                </div>
+                <div class="row tax">
+                    <span>Tax (30%)</span>
+                    <span class="amount" id="abhi-tax">-₹0</span>
+                </div>
+                <div class="divider"></div>
+                <div class="row total">
+                    <span>Net Profit</span>
+                    <span class="amount" id="abhi-net">₹0</span>
+                </div>
+            </div>
+
+            <div class="card animesh">
+                <h2>Animesh</h2>
+                <div class="row">
+                    <span>Gross Share</span>
+                    <span class="amount" id="ani-gross">₹0</span>
+                </div>
+                <div class="row tax">
+                    <span>Tax (30%)</span>
+                    <span class="amount" id="ani-tax">-₹0</span>
+                </div>
+                <div class="divider"></div>
+                <div class="row total">
+                    <span>Net Profit</span>
+                    <span class="amount" id="ani-net">₹0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
